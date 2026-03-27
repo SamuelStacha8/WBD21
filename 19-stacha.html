@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje stránka o Dennisu Rodmanovi</title>
+  <style>
+.tab-switch, .tabs p { display: none; } /* schová inputy s classou tab-switch  a všechny odstavce uvnitř classy tabs */
+#career:checked ~ .career { display: block; } /* zobrazí odstavec s classou XXX, který sousedí a následuje vybraný radio button s id XXX, XXX nahraďte vaší classou/id a zkopírujte pro každý odstavec */ 
+#achievements:checked ~ .achievements { display: block; }
+#controversies:checked ~ .controversies { display: block; }
+img {width:600px; float:right; margin-left:12px }
+section {
+    background-color: rgb(158, 42, 58);
+    padding:12px;
+}
+body{ margin: 0;
+}
+h1 {text-align:center;}
+.tabs { width: 100%; max-width:800px; margin: 60px auto;}
+.tabs p {
+    padding: 12px;
+    background-color: rgb(255, 135, 135);
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 9px;
+    margin: 0px;
+}
+.tab-radio {
+    padding: 12px;
+    background-color: rgb(255, 135, 135);
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 9px;
+    position:relative;
+    top: 3px;
+    left: 20px;
+    display: inline-block;
+    border-radius: 24px 24px 0 0;
+}
+.tab-switch:checked + label.tab-radio {border-bottom-color: rgb(255, 135, 135);}
+.zelena {background-color: rgb(252, 147, 147);}
+.gradient {height: 100px; background: linear-gradient(rgb(158, 42, 58),rgb(252, 147, 147) )}
+.akordeon p {
+    max-height: 0;
+    overflow:hidden;
+}
+input[type="checkbox"]:checked + p { max-height: 200px;}
+.akordeon input {display: none;}
+.akordeon label {background:rgb(158, 42, 58);
+                display: block;
+            padding:12px;
+            background: linear-gradient(rgb(158, 42, 58), rgb(252, 147, 147), rgb(158, 42, 58));
+        margin:auto; }
+.akordeon p {background:rgb(158, 42, 58);
+ margin:0 auto;
+padding: 0 12px;
+transition: all 0.5s ease; }
+ .akordeon p, .akordeon label {max-width: 800px;}
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="odkaz odkaz-zpet" href="index.html">Zpět na hl. stránku</a>
+
+
+    <section>
+        <h1>Dennis Rodman</h1>
+        <div class="tabs">
+            <input type="radio" name="tab-switch" class="tab-switch" id="career">
+            <label class="tab-radio" for="career">Career</label>
+            <input type="radio" name="tab-switch" class="tab-switch" id="achievements">
+            <label class="tab-radio" for="achievements">Achievements</label>
+            <input type="radio" name="tab-switch" class="tab-switch" id="controversies">
+            <label class="tab-radio" for="controversies">Controversies</label>
+            <p class="career">
+                <img src="https://media.kgw.com/assets/KGW/images/63575199-8535-4e21-aa90-e4fcb620ad77/63575199-8535-4e21-aa90-e4fcb620ad77_1920x1080.jpg">
+                Dennis Keith Rodman (born May 13, 1961) is an American former professional basketball player. Renowned for his defensive and rebounding abilities, his biography on the official NBA website states that he is "arguably the best rebounding forward in NBA history". Nicknamed "the Worm", he played for the Detroit Pistons, San Antonio Spurs, Chicago Bulls, Los Angeles Lakers, and Dallas Mavericks of the National Basketball Association (NBA). Rodman played at the small forward position in his early years before becoming a power forward.
+            </p>
+            <p class="achievements">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.FoiOeurq9d9fHB6HY6IR6AAAAA?rs=1&pid=ImgDetMain&o=7&rm=3">
+                He earned NBA All-Defensive First Team honors seven times and won the NBA Defensive Player of the Year Award twice. He also led the NBA in rebounds per game for a record seven consecutive years and won five NBA championships. On April 1, 2011, the Pistons retired Rodman's No. 10 jersey, and he was inducted into the Naismith Memorial Basketball Hall of Fame later that year. In October 2021, Rodman was honored as one of the league's greatest players of all-time by being named to the NBA 75th Anniversary Team.
+            </p>
+            <p class="controversies">
+                <img src="https://www.thewalkoffame.it/wp-content/uploads/2020/03/dennis-rodman-1-scaled.jpg">
+                Rodman experienced an unhappy childhood and was often described as shy and introverted in his early years. After contemplating suicide in 1993, he reinvented himself as a "bad boy" and became notorious for numerous controversial antics. He repeatedly dyed his hair in artificial colors, had many piercings and tattoos, and regularly disrupted games by clashing with opposing players and officials. He famously wore a wedding dress to promote his 1996 autobiography Bad as I Wanna Be. Rodman also attracted international attention for his visits to North Korea and his subsequent befriending of the North Korean supreme leader Kim Jong Un in 2013.
+            </p>
+        </div>
+    </section>
+
+<div class="gradient"></div>
+
+<section class="zelena">
+ <div class="akordeon">
+    <label for="el">Early life</label>
+    <input type="checkbox" id="el">
+
+    <p>
+        Rodman was born in Trenton, New Jersey, the son of Shirley and Philander Rodman, Jr., an Air Force enlisted member, who later fought in the Vietnam War. When he was young, his father left his family, eventually settling in the Philippines. Rodman has many brothers and sisters: according to his father, he has either 26 or 28 siblings on his father's side. However, Rodman has stated that he is the oldest of a total of 47 children.
+    </p>
+    <label for="cc">College career</label>
+    <input type="checkbox" id="cc">
+    <p>
+        After finishing high school, Rodman worked as an overnight janitor at Dallas Fort Worth International Airport. He then experienced a sudden growth spurt from 5 ft 11 in (1.80 m) to 6 ft 7 in (2.01 m) and decided to try basketball again, despite becoming even more withdrawn because he felt odd in his own body.
+    </p>
+    <label for="ec">Early career</label>
+    <input type="checkbox" id="ec">
+    <p>
+        Rodman made himself eligible for the 1986 NBA draft. He was drafted by the Detroit Pistons as the third pick in the second round (27th overall), joining the rugged team of coach Chuck Daly that was called "Bad Boys" for their hard-nosed approach to basketball. The squad featured Isiah Thomas and Joe Dumars at the guard positions, Adrian Dantley and Sidney Green at forward, and center Bill Laimbeer. Bench players who played more than 15 minutes per game were sixth man Vinnie Johnson and the backup forwards Rick Mahorn and John Salley. Rodman fit well into this ensemble, providing 6.5 points, 4.7 rebounds and some tough defense in 15.0 minutes of playing time per game.
+    </p>
+ </div>
+</section>
+</body>
+</html>
